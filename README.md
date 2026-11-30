@@ -31,9 +31,11 @@ PROFINET
 Drive integration
 Diagnostics
 Commissioning-oriented testing
+
 Repository Structure
 S7-1200/ - initial working PLC projects developed mainly in LAD
 S7-1500/ - further project development using SCL and more structured architecture
+
 Purpose
 This repository is a learning and engineering portfolio.
 
